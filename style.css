@@ -24,3 +24,16 @@ h1{
     border-radius: 8px;
     line-height: 1.8;
 }
+button{
+    padding:10px 20px;
+    font-size:16px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+#output{
+    background:#222;
+    color:#00ff66;
+    padding:10px;
+    min-height:120px;
+}

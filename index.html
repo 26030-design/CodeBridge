@@ -14,10 +14,10 @@
 
 <h1>CodeBridge</h1>
 
-<div style="display:flex; gap:20px;">
+<div style="display:flex; gap:20px; align-items:flex-start;">
   <div id="blocklyDiv" style="width:70%; height:600px;"></div>
 
-  <div style="width:30%;">
+<div style="width:30%; overflow-y:auto; max-height:600px;">
     <h2>Python 코드</h2>
     <pre id="pythonCode"></pre>
     <h2>코드 설명</h2>
@@ -25,11 +25,14 @@
   </div>
 </div>
 
-<h2>Python 코드</h2>
-<pre id="pythonCode"></pre>
 
 <script src="toolbox.js"></script>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.28.3/full/pyodide.js"></script>
 <script src="script.js"></script>
 
 </body>
 </html>
+<button id="runButton">▶ 실행</button>
+
+<h2>실행 결과</h2>
+<pre id="output"></pre>

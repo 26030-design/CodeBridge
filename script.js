@@ -41,3 +41,33 @@ function explainCode(code) {
 
     document.getElementById("explanation").innerHTML = explanation;
 }
+let pyodide;
+
+async function initPyodide() {
+    pyodide = await loadPyodide();
+}
+
+initPyodide();
+document.getElementById("runButton").addEventListener("click", runPython);
+
+async function runPython() {
+
+    const code =
+        document.getElementById("pythonCode").textContent;
+
+    try{
+
+        const result =
+            await pyodide.runPythonAsync(code);
+
+        document.getElementById("output").textContent =
+            result ?? "실행 완료";
+
+    }catch(err){
+
+        document.getElementById("output").textContent =
+            err;
+
+    }
+
+}
