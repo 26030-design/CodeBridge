@@ -7,13 +7,23 @@
   <link rel="stylesheet" href="style.css">
 
   <script src="https://unpkg.com/blockly/blockly.min.js"></script>
+  <script src="https://unpkg.com/blockly/python_compressed.js"></script>
 </head>
 
 <body>
 
 <h1>CodeBridge</h1>
 
-<div id="blocklyDiv"></div>
+<div style="display:flex; gap:20px;">
+  <div id="blocklyDiv" style="width:70%; height:600px;"></div>
+
+  <div style="width:30%;">
+    <h2>Python 코드</h2>
+    <pre id="pythonCode"></pre>
+    <h2>코드 설명</h2>
+<div id="explanation"></div>
+  </div>
+</div>
 
 <h2>Python 코드</h2>
 <pre id="pythonCode"></pre>
